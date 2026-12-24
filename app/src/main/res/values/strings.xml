@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">DiamondClip</string>
+    <string name="app_tagline">ফ্রি কার্টুন ভিডিও মেকার</string>
+
+    <!-- Studio Sections -->
+    <string name="preview_title">লাইভ প্রিভিউ</string>
+    <string name="preview_button">প্রিভিউ দেখুন</string>
+    <string name="preview_pause">থামান</string>
+    <string name="preview_replay">আবার চালান</string>
+    <string name="preview_scene_badge">দৃশ্য %1$s / %2$s</string>
+    <string name="preview_play_cd">কার্টুন প্রিভিউ চালান</string>
+    <string name="preview_pause_cd">কার্টুন প্রিভিউ থামান</string>
+    <string name="preview_canvas_cd">কার্টুন অ্যানিমেশন প্রিভিউ</string>
+    <string name="logo_cd">DiamondClip লোগো</string>
+    <string name="close_cd">বন্ধ করুন</string>
+
+    <!-- Story Input -->
+    <string name="story_label">গল্প লিখুন (প্রতি লাইনে একটি দৃশ্য)</string>
+    <string name="story_placeholder">প্রতি লাইনে একটি করে দৃশ্য লিখুন…</string>
+    <string name="story_default">একদিন সকালে রাজু নদীর ধারে গেল।\nসে একটা সুন্দর নৌকা দেখল।\nসন্ধ্যায় সে খুশি মনে বাড়ি ফিরল।</string>
+    <string name="story_scene_count">%1$sটি দৃশ্য</string>
+    <string name="story_copy_button">গল্প কপি করুন</string>
+    <string name="story_copied">গল্প কপি হয়েছে</string>
+    <string name="story_error_empty">আগে গল্প লিখুন।</string>
+    <string name="story_reset_button">নমুনা গল্প</string>
+    <string name="story_clear_cd">গল্প মুছুন</string>
+
+    <!-- Style Selector -->
+    <string name="style_label">স্টাইল</string>
+    <string name="style_2d">2D কার্টুন</string>
+    <string name="style_2d_desc">ক্লাসিক ফ্ল্যাট</string>
+    <string name="style_3d">3D স্টাইল কার্টুন</string>
+    <string name="style_3d_desc">শেডেড ও গ্রিড</string>
+
+    <!-- Duration Selector -->
+    <string name="duration_label">ভিডিওর দৈর্ঘ্য</string>
+    <string name="duration_1m">১ মিনিট</string>
+    <string name="duration_2m">২ মিনিট</string>
+    <string name="duration_5m">৫ মিনিট</string>
+    <string name="duration_10m">১০ মিনিট</string>
+    <string name="duration_30m">৩০ মিনিট</string>
+
+    <!-- Optional Media -->
+    <string name="media_section_title">মিডিয়া ও সাউন্ড (ঐচ্ছিক)</string>
+    <string name="bg_label">নিজের ব্যাকগ্রাউন্ড ছবি</string>
+    <string name="bg_pick">ছবি বেছে নিন</string>
+    <string name="bg_selected">ছবি যুক্ত হয়েছে</string>
+    <string name="bg_clear">বাদ দিন</string>
+    <string name="bg_error">ছবিটি খোলা যায়নি, অন্য ছবি দিন।</string>
+    <string name="bg_thumb_cd">ব্যাকগ্রাউন্ড ছবির প্রিভিউ</string>
+
+    <string name="audio_label">নিজের ভয়েস বা গান</string>
+    <string name="audio_hint">না দিলে হালকা বাজনা বাজবে</string>
+    <string name="audio_pick">অডিও বেছে নিন</string>
+    <string name="audio_default_active">হালকা বাজনা চালু</string>
+    <string name="audio_clear">বাদ দিন</string>
+    <string name="audio_error">অডিও ফাইলটি খোলা যায়নি।</string>
+
+    <!-- Video Creation -->
+    <string name="create_video_button">ভিডিও তৈরি করুন</string>
+    <string name="cancel_button">বাতিল করুন</string>
+    <string name="status_preparing">প্রস্তুত হচ্ছে…</string>
+    <string name="status_progress">তৈরি হচ্ছে: %1$s%%</string>
+    <string name="status_finalizing">MP4 ফাইল সাজানো হচ্ছে…</string>
+    <string name="status_done">ভিডিও তৈরি হয়েছে!</string>
+    <string name="status_cancelled">আপনি বাতিল করেছেন</string>
+    <string name="status_error">সমস্যা হয়েছে: %1$s</string>
+    <string name="status_frame_detail">ফ্রেম %1$s / %2$s</string>
+
+    <!-- Output Actions -->
+    <string name="output_ready_title">আপনার MP4 ভিডিও প্রস্তুত</string>
+    <string name="download_button">গ্যালারিতে সেভ করুন</string>
+    <string name="saved_button">গ্যালারিতে সেভ হয়েছে</string>
+    <string name="saved_toast">Movies/DiamondClip ফোল্ডারে সেভ হয়েছে</string>
+    <string name="save_error">সেভ করা যায়নি: %1$s</string>
+    <string name="share_button">শেয়ার করুন</string>
+    <string name="play_video_button">ভিডিও চালান</string>
+    <string name="video_dialog_title">তৈরি ভিডিও</string>
+    <string name="video_meta">%1$s • %2$s • 720×1280 MP4</string>
+    <string name="error_no_encoder">এই ডিভাইসে MP4 এনকোডার পাওয়া যায়নি</string>
+</resources>

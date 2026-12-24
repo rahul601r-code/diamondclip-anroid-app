@@ -1,0 +1,6 @@
+{
+  "name": "DiamondClip",
+  "description": "বাংলা গল্প থেকে 2D ও 3D স্টাইল কার্টুন MP4 ভিডিও তৈরি করার অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
